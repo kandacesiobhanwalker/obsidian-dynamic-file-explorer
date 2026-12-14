@@ -1,2 +1,15 @@
-# obsidian-dynamic-file-explorer
-Animated folders and responsive file icons.
+# Animated Folders
+
+Version 0.0.3 · Kandace
+
+Replaces the file explorer's disclosure chevrons with Obsidian's built-in Lucide `folder` and `folder-open` icons. Opening and closing crossfades the two icons over 180 ms while the open folder's front panel moves. This is a flap transition, not an SVG outline morph.
+
+The original collapse controls remain in place, preserving clicking, keyboard interaction, dragging and Flexplorer sorting. Icons inherit the theme's size, stroke and colour. Reduced-motion preferences disable transitions. Disabling the plugin removes its icons and restores the existing controls.
+
+No dependencies, settings, network access or changes to note content. Only file explorer views are decorated. Other tree views retain their chevrons.
+
+If installed while Obsidian is running, reload the app once to discover the plugin. Enable **Animated Folders** under **Settings → Community plugins** if needed.
+
+0.0.2: Track the collapse control’s own collapsed state and leave an 8 px gap between the folder icon and its label.
+
+0.0.3: Use explicit Lucide IDs to bypass Obsidian’s legacy `folder` alias, which resolves to folder-open.

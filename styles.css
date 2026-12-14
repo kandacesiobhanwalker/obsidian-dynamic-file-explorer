@@ -1,0 +1,68 @@
+/* Keep the original control and hit area; only replace its visible icon. */
+.nav-folder-title > .animated-folders-control {
+  position: absolute;
+  width: var(--icon-size, 16px);
+  margin-inline-start: calc(-1 * (var(--icon-size, 16px) + 8px)) !important;
+  transform: none !important;
+  opacity: 1;
+}
+.nav-folder-title > .animated-folders-control > svg,
+.nav-folder-title > .animated-folders-control::before,
+.nav-folder-title > .animated-folders-control::after {
+  display: none !important;
+}
+.nav-folder-title > .animated-folders-control > .animated-folders-icons {
+  display: inline-grid;
+  width: var(--icon-size, 16px);
+  height: var(--icon-size, 16px);
+  vertical-align: middle;
+  pointer-events: none;
+}
+/* Specificity also overrides Baseline's colourful-folder icon hiding. */
+.nav-folder .nav-folder-title > .animated-folders-control .animated-folders-icons > svg {
+  display: block !important;
+  grid-area: 1 / 1;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  stroke-width: var(--icon-stroke, 2);
+  transform: none !important;
+  transition: opacity 180ms ease;
+}
+.nav-folder-title > .animated-folders-control .animated-folders-closed {
+  opacity: 0;
+}
+.nav-folder-title > .animated-folders-control .animated-folders-open {
+  opacity: 1;
+}
+.animated-folders-icons .animated-folders-flap {
+  transform-box: view-box;
+  transform-origin: 12px 20px;
+  transform: scaleY(1) skewX(0deg);
+  transition: transform 180ms cubic-bezier(.2, .7, .2, 1);
+}
+/* Obsidian also puts is-collapsed directly on the collapse control. */
+.nav-folder-title > .animated-folders-control.is-collapsed .animated-folders-closed,
+.nav-folder.is-collapsed > .nav-folder-title > .animated-folders-control .animated-folders-closed {
+  opacity: 1;
+}
+/* Obsidian also puts is-collapsed directly on the collapse control. */
+.nav-folder-title > .animated-folders-control.is-collapsed .animated-folders-open,
+.nav-folder.is-collapsed > .nav-folder-title > .animated-folders-control .animated-folders-open {
+  opacity: 0;
+}
+/* Obsidian also puts is-collapsed directly on the collapse control. */
+.nav-folder-title > .animated-folders-control.is-collapsed .animated-folders-flap,
+.nav-folder.is-collapsed > .nav-folder-title > .animated-folders-control .animated-folders-flap {
+  transform: scaleY(.72) skewX(-12deg);
+}
+@media (prefers-reduced-motion: reduce) {
+  .nav-folder .nav-folder-title > .animated-folders-control .animated-folders-icons > svg,
+  .animated-folders-icons .animated-folders-flap {
+    transition: none;
+  }
+}
+body.mod-reduce-motion .animated-folders-icons > svg,
+body.mod-reduce-motion .animated-folders-icons .animated-folders-flap {
+  transition: none !important;
+}
