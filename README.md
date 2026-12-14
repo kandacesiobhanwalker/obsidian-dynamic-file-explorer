@@ -30,4 +30,4 @@ If installed while Obsidian is running, reload the app once to discover the plug
 ---
 
 ## License
-(GPL 3.0)[LICENSE]
+[GPL 3.0](LICENSE)
