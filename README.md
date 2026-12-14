@@ -1,11 +1,11 @@
 <div align="center">
 
 # Dynamic File Explorer
-### Navigate your notes at a glance
+### An animated, responsive sidebar
 
-**Animated, responsive file and folder icons for Obsidian's native file explorer.**
+**File and folder icon animations for Obsidian's native file explorer.**
 
-A more visually dynamic sidebar with folder icons that animate on click and file icons that update automatically as you type.
+Navigate your notes at a glance with a more visually dynamic sidebar: folder icons that animate on click and file icons that update automatically as you type.
 
 </div>
 
