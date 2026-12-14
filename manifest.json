@@ -1,9 +1,10 @@
 {
-  "id": "animated-folders",
+  "id": "dynamic-file-explorer",
   "name": "Animated Folders",
   "version": "0.0.3",
   "minAppVersion": "1.1.0",
-  "description": "Replace file explorer chevrons with animated Lucide folder icons.",
+  "description": "An animated, responsive sidebar",
   "author": "Kandace",
+  "authorUrl": "https://github.com/kandacesiobhanwalker/dynamic-file-explorer",
   "isDesktopOnly": false
 }
