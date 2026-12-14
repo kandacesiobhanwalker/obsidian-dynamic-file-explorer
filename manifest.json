@@ -3,7 +3,7 @@
   "name": "Dynamic File Explorer",
   "version": "0.0.3",
   "minAppVersion": "1.1.0",
-  "description": "An animated, responsive sidebar",
+  "description": "An animated, responsive sidebar.",
   "author": "Kandace",
   "authorUrl": "https://github.com/kandacesiobhanwalker/dynamic-file-explorer",
   "isDesktopOnly": false
