@@ -7,7 +7,7 @@
 
 Navigate your notes at a glance with a more visually dynamic sidebar: folder icons that animate on click and file icons that update automatically as you type.
 
-![badge](https://shieldcn.dev/badge/release-v0.0.3.svg?split=true&color=0088ff&labelColor=8e8e93&valueColor=f2f2f7&labelTextColor=48484a) [![badge](https://shieldcn.dev/badge/obsidian-v0.0.3.svg?split=true&logo=obsidian&logoColor=8b5cf6&color=8b5cf6&labelColor=8e8e93&valueColor=f2f2f7&labelTextColor=48484a)](https://obsidian.md) [![badge](https://shieldcn.dev/github/kandacesiobhanwalker/obsidian-dynamic-file-explorer/license.svg?split=true&color=0088ff&labelColor=8e8e93&valueColor=f2f2f7&labelTextColor=48484a)](https://github.com/kandacesiobhanwalker/obsidian-dynamic-file-explorer) 
+![badge](https://shieldcn.dev/badge/release-v0.0.3.svg?split=true&color=0088ff&labelColor=8e8e93&valueColor=f2f2f7&labelTextColor=48484a) [![badge](https://shieldcn.dev/badge/obsidian-≤1.7.0.svg?split=true&logo=obsidian&logoColor=8b5cf6&color=8b5cf6&labelColor=8e8e93&valueColor=f2f2f7&labelTextColor=48484a)](https://obsidian.md) [![badge](https://shieldcn.dev/github/kandacesiobhanwalker/obsidian-dynamic-file-explorer/license.svg?split=true&color=0088ff&labelColor=8e8e93&valueColor=f2f2f7&labelTextColor=48484a)](https://github.com/kandacesiobhanwalker/obsidian-dynamic-file-explorer) 
 
 </div>
 
